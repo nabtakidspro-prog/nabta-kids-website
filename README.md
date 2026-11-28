@@ -18,7 +18,7 @@ The website is `index.html`. It is in Arabic and English, and the button at the 
 3. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
 
 ## Donations
-Donations are by Interac e-Transfer, for donors in Canada,, using nabtakidspro@gmail.com. For it to work, register this email for **Interac Autodeposit** in your online banking. Keep a record of every donation (donor, date, amount and reference).
+Donations are by Interac e-Transfer, for donors in Canada, using nabtakidspro@gmail.com. For it to work, register this email for **Interac Autodeposit** in your online banking. Keep a record of every donation (donor, date, amount and reference).
 
 ## Contact
 nabtakidspro@gmail.com
